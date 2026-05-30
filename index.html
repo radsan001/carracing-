@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Drifter 3D</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HUD Layer -->
+    <div id="hud">
+        <div id="score-display">SCORE: <span id="score-value">0</span></div>
+        <div id="speed-display"><span id="speed-value">0</span> KM/H</div>
+    </div>
+
+    <!-- Start Menu Overlay -->
+    <div id="start-menu" class="overlay active">
+        <div class="panel">
+            <h1 class="glitch" data-text="NEON DRIFTER">NEON DRIFTER</h1>
+            <p>Use [WASD] or [Arrow Keys] to drive.</p>
+            <p>Dodge obstacles. Survive.</p>
+            <button id="start-btn" class="neon-btn">START ENGINE</button>
+        </div>
+    </div>
+
+    <!-- Game Over Overlay -->
+    <div id="game-over-menu" class="overlay">
+        <div class="panel">
+            <h1 class="game-over-text">CRASHED!</h1>
+            <h2>FINAL SCORE: <span id="final-score">0</span></h2>
+            <button id="restart-btn" class="neon-btn">RETRY</button>
+        </div>
+    </div>
+
+    <!-- Three.js (r128) from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Main Game Logic -->
+    <script src="game.js"></script>
+</body>
+</html>
